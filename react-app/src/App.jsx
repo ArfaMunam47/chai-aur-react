@@ -1,19 +1,20 @@
 import React from 'react'
+import {useState} from 'react'
 
 const App = () => {
- function submit(e){
+  const [value, setvalue] = useState('');
+function submit(e){
   e.preventDefault()
-  console.log('Submitted')
- }
+  console.log(value)
+  setvalue('')
+}
   return (
-
     <>
-    <form onSubmit={(e)=>{
-      submit(e)
-    }}
+    <form onSubmit={(e)=> submit(e)}
      className='bg-white text-black p-10 h-100 m-10 rounded-lg'>
-      <input className='p-9 m-6 bg-pink-800 text-3xl rounded-lg mr-150 border-9 text-white' placeholder='Enter anything You want' type='text'></input>
-   <button className='bg-purple-800 p-5 text-white p-3 ml-7 -mt-4 rounded-lg border-2 border-white' type='submit'>Submit</button>
+      <input value={value} onChange={(e)=> setvalue(e.target.value)}
+      className='p-9 m-4 bg-pink-800 text-3xl rounded-lg mr-150 border-9 text-white' placeholder='Enter anything You want' type='text'></input>
+   <button className='bg-purple-800 p-5 text-white ml-7 -mt-4 rounded-lg border-2 border-white' type='submit'>Submit</button>
     </form>
     </>
   )
