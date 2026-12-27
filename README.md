@@ -1,25 +1,37 @@
-# ☕ Chai aur React
+# ☕ React Learning Journey
 
-Welcome to my **Chai aur React** learning journey! 🚀
+Welcome to my **React Learning Repository!** 🚀
 
-This repository is dedicated to documenting everything I learn throughout the course, from React fundamentals to building real world applications.
+This repository documents my React development journey, combining lessons, concepts, and hands-on practice from two amazing learning platforms:
 
-### 🎯 My Goal
+- **[Chai aur Code](https://www.youtube.com/@chaiaurcode)**
+- **[Sheryians Coding School](https://www.youtube.com/@SheryiansCodingSchool)**
 
-I am determined to **complete the Chai aur React course** and strengthen my React skills through consistent learning, practice, and projects.
+### 🎯 About This Repository
 
-### 🌱 What I'm Exploring
+A collection of everything I've learned while exploring React, strengthening my fundamentals, and applying concepts through practical coding exercises.
 
-• React fundamentals
-• Components and props
-• State and hooks
-• React Router
-• Modern frontend development
-• Building real world projects
+### 📚 What I've Learned
 
-### 🚀 Learning in Progress
+- React Fundamentals
+- Components and Props
+- JSX and Component Rendering
+- State Management with `useState`
+- React Hooks
+- Event Handling
+- Conditional Rendering
+- React Router
+- Reusable Components
+- Modern Frontend Development
 
-This repository will grow alongside my learning journey.
-**Learn → Practice → Build → Improve → Repeat.**
+### ✅ Learning Status
 
-> 💡 Not just watching the course. I'm here to understand, build, and become a better developer.
+**React Course Completed!**
+
+Successfully completed my learning journey through **Chai aur Code** and **Sheryians Coding School**. This repository reflects my practice, understanding, and implementation of React concepts.
+
+### 🚀 My Development Philosophy
+
+**Learn → Understand → Practice → Build → Improve**
+
+> 💡 Completing a course is just the beginning. The real learning happens when you start building.
