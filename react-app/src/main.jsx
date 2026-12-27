@@ -1,12 +1,17 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, createBrowserRouter } from 'react-router-dom'
+import {BrowserRouter} from 'react-router-dom'
+import UserContext from './context/usercontext.jsx'
 import './App.css'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
+ <BrowserRouter>
+    
+    <UserContext><App/></UserContext>
+    </BrowserRouter> 
+  
 
-   <BrowserRouter>
-    <App /></BrowserRouter>
+ 
 )
  

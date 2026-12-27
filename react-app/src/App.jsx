@@ -1,7 +1,18 @@
 import React, { useEffect } from 'react'
 import {useState} from 'react'
+import Nav from './components/Nav.jsx'
 import axios from 'axios'
+import { BrowserRouter } from 'react-router-dom'
+import {Route,Routes} from 'react-router-dom'
+import Home from './pages/Home'
+import About from './pages/About'
+import Service from './pages/Service'
+import Card from './components/Card'
+import {useContext} from 'react'
+import { dataContext } from './context/usercontext.jsx'
 const App = () => {
+ const name=useContext(dataContext)
+ console.log(name)
   const [data, setdata] = useState([])
 
   const getData= async ()=>{
@@ -14,16 +25,29 @@ const App = () => {
   }, []);
   
   return (
-    <><div className='p-9'>
-      <button onClick={getData} className='bg-amber-500 text-3xl mb-5 font-bold active:scale-75 text-amber-50 p-7 border-4 rounded-3xl'>Click Me</button>
+
+    <>
+     <Nav/>
+    <div className="div">
+ <Routes>
+  <Route path='/' element={<Home/>}/>
+  <Route path='/About' element={<About/>}/>
+  <Route path='/Service' element={<Service/>}/>
+ </Routes>
+     
+    </div>
+    <Card/>
+   <div className='p-9'>
+     <button onClick={getData} className='bg-amber-500 text-3xl mb-5 font-bold active:scale-75 text-amber-50 p-7 border-4 rounded-3xl'>Click Me, {name}</button>
       {data.map(function(elem,idx){
         return <div key={idx} className='w-full p-4 mb-3 bg-green-600 flex justify-between items-center'>
           <h2 className='text-3xl text-amber-50'>Height= {elem.height} </h2>
           <img className='w-40 h-40 border-amber-200 border-4 rounded-2xl 'src={elem.download_url}alt="" />
+          <a href="/Service">Services</a>
         </div>
       })}
       </div>
-      </>
+    </>
   )
 }
 
